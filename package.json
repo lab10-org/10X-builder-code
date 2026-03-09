@@ -1,0 +1,17 @@
+{
+  "name": "10xbuilder-code",
+  "version": "1.0.0",
+  "description": "Landing page veterinaria con TailwindCSS y JavaScript Vanilla",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "css:watch": "tailwindcss -i ./src/styles/input.css -o ./public/assets/css/styles.css --watch",
+    "css:build": "tailwindcss -i ./src/styles/input.css -o ./public/assets/css/styles.css --minify",
+    "dev": "npm run css:watch",
+    "build": "npm run css:build"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
